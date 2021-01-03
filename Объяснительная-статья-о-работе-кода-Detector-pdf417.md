@@ -1,4 +1,4 @@
-private static final float MAX_AVG_VARIANCE = 0.42f;
+> private static final float MAX_AVG_VARIANCE = 0.42f;
   private static final float MAX_INDIVIDUAL_VARIANCE = 0.8f;
 
   // B S B S B S B S Bar/Space pattern
